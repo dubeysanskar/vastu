@@ -80,8 +80,12 @@ em.gold { color: var(--gold); }
 .header.is-hidden { transform: translateY(-110%); }
 .brand { display: flex; align-items: center; gap: 12px; color: var(--brown); }
 .logo { color: var(--terracotta); flex: none; }
-.logo-spin { transform-origin: 20px 20px; animation: spin 30s linear infinite; }
-.brand:hover .logo-spin { animation-duration: 4s; }
+.logo-ring { transform-origin: 24px 24px; }
+.logo.is-animated .logo-ring { animation: spin 40s linear infinite; }
+.brand:hover .logo-ring { animation-duration: 5s; }
+.logo-flame { transform-origin: 24px 31px; transform-box: view-box; }
+.logo.is-animated .logo-flame { animation: flicker 2.6s ease-in-out infinite; }
+@keyframes flicker { 0%, 100% { transform: scale(1) rotate(0); } 30% { transform: scale(1.06, .95) rotate(-3deg); } 60% { transform: scale(.96, 1.05) rotate(2deg); } }
 .brand-name { display: block; font-family: var(--serif); font-weight: 600; font-size: 1.02rem; line-height: 1.1; }
 .brand-tag { display: block; font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.26em; color: var(--terracotta); }
 .nav { display: flex; align-items: center; gap: 32px; font-size: 0.86rem; font-weight: 400; }
@@ -124,11 +128,6 @@ em.gold { color: var(--gold); }
 @keyframes unveil { from { clip-path: inset(100% 0 0 0 round 240px 240px 8px 8px); } to { clip-path: inset(0 0 0 0 round 240px 240px 8px 8px); } }
 @keyframes zoomOut { from { transform: scale(1.25); } to { transform: scale(1); } }
 .hero-img-small { width: 34%; aspect-ratio: 3/4; left: 0; bottom: 12%; border-radius: 120px 120px 6px 6px; border: 6px solid var(--cream); box-shadow: 0 30px 60px -30px rgba(44, 26, 14, .5); animation: fadeUp 1.2s 1s var(--ease) both; }
-.badge { position: absolute; top: 6%; left: 4%; width: 120px; height: 120px; display: grid; place-items: center; background: var(--brown); color: var(--cream); border-radius: 50%; animation: fadeUp 1s 1.3s var(--ease) both; }
-.badge svg { position: absolute; inset: 0; animation: spin 18s linear infinite; }
-.badge text { font-family: var(--mono); font-size: 8.4px; letter-spacing: 2.6px; fill: var(--gold); }
-.badge span { font-family: var(--serif); font-size: 1.6rem; line-height: 1; text-align: center; }
-.badge small { display: block; font-family: var(--mono); font-size: .55rem; letter-spacing: .2em; color: rgba(250, 246, 238, .6); }
 .featured-card { position: absolute; right: -16px; bottom: 7%; background: rgba(250, 246, 238, 0.94); backdrop-filter: blur(8px); padding: 18px 22px; display: grid; gap: 4px; font-size: 0.78rem; color: var(--brown-mid); border-radius: 6px; box-shadow: 0 24px 50px -24px rgba(44, 26, 14, .5); }
 .featured-card strong { font-family: var(--serif); font-weight: 400; font-size: 1.15rem; color: var(--brown); }
 .scroll-cue { position: absolute; left: 50%; bottom: 26px; width: 24px; height: 40px; border: 1px solid rgba(44, 26, 14, .3); border-radius: 20px; }
@@ -466,8 +465,6 @@ em.gold { color: var(--gold); }
   .hero h1 { font-size: 2.7rem; }
   .hero-media { height: 440px; }
   .hero-img-main { left: 10%; }
-  .badge { width: 96px; height: 96px; }
-  .badge svg text { font-size: 9px; }
   .featured-card { right: 0; }
   .stats { gap: 24px; }
   .stats dt { font-size: 1.8rem; }

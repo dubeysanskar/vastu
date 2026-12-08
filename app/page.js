@@ -65,13 +65,6 @@ export default function Home() {
             <div className="hero-img hero-img-small" data-parallax="0.12">
               <Image src={img.diya} alt="Brass oil lamp with flowers" fill sizes="200px" />
             </div>
-            <div className="badge" aria-hidden>
-              <svg viewBox="0 0 120 120">
-                <defs><path id="circ" d="M60 60 m-46 0 a46 46 0 1 1 92 0 a46 46 0 1 1 -92 0" /></defs>
-                <text><textPath href="#circ">EST. 2008 · VASTU + INTERIORS · KOLKATA · </textPath></text>
-              </svg>
-              <span>15+<small>yrs</small></span>
-            </div>
             <div className="featured-card" data-parallax="-0.06">
               <span className="mono-label">Featured project</span>
               <strong>The Mehta Residence</strong>
