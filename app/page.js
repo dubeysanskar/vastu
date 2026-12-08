@@ -288,7 +288,7 @@ export default function Home() {
           <p className="footer-big" data-reveal>Design with intention. <em>Live with ease.</em></p>
           <div className="footer-grid">
             <div className="footer-brand">
-              <Logo size={42} />
+              <Logo size={52} />
               <div>
                 <strong>{site.name}</strong>
                 <span>Vastu Shastra + Interior Design · Kolkata</span>

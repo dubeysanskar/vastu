@@ -80,14 +80,17 @@ em.gold { color: var(--gold); }
 .header.is-hidden { transform: translateY(-110%); }
 .brand { display: flex; align-items: center; gap: 12px; color: var(--brown); }
 .logo { color: var(--terracotta); flex: none; }
-.logo-ring { transform-origin: 24px 24px; }
-.logo.is-animated .logo-ring { animation: spin 40s linear infinite; }
-.brand:hover .logo-ring { animation-duration: 5s; }
-.logo-flame { transform-origin: 24px 31px; transform-box: view-box; }
-.logo.is-animated .logo-flame { animation: flicker 2.6s ease-in-out infinite; }
-@keyframes flicker { 0%, 100% { transform: scale(1) rotate(0); } 30% { transform: scale(1.06, .95) rotate(-3deg); } 60% { transform: scale(.96, 1.05) rotate(2deg); } }
-.brand-name { display: block; font-family: var(--serif); font-weight: 600; font-size: 1.02rem; line-height: 1.1; }
-.brand-tag { display: block; font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.26em; color: var(--terracotta); }
+.logo-star { transform-origin: 32px 22px; transform-box: view-box; }
+.logo.is-animated .logo-star { animation: twinkle 6s ease-in-out infinite; }
+.brand:hover .logo-star { animation: starSpin .9s var(--ease); }
+.logo-lotus { transform-origin: 32px 54px; transform-box: view-box; }
+.logo.is-animated .logo-lotus { animation: bloom 1.4s .3s var(--ease) both; }
+@keyframes twinkle { 0%, 80%, 100% { transform: scale(1) rotate(0); } 88% { transform: scale(1.25) rotate(45deg); } }
+@keyframes starSpin { to { transform: rotate(90deg); } }
+@keyframes bloom { from { transform: scale(.3); opacity: 0; } }
+.brand-name { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.2rem; line-height: 1.05; letter-spacing: -.01em; }
+.brand-name em { font-style: italic; color: var(--terracotta); }
+.brand-tag { display: block; font-family: var(--mono); font-size: 0.56rem; letter-spacing: 0.32em; color: var(--brown-mid); margin-top: 3px; }
 .nav { display: flex; align-items: center; gap: 32px; font-size: 0.86rem; font-weight: 400; }
 .nav a:not(.btn) { position: relative; overflow: hidden; }
 .nav a:not(.btn)::after { content: ""; position: absolute; left: 0; bottom: -2px; width: 100%; height: 1px; background: var(--terracotta); transform: scaleX(0); transform-origin: right; transition: transform .4s var(--ease); }

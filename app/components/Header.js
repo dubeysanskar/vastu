@@ -28,9 +28,9 @@ export default function Header() {
   return (
     <header className={`header ${scrolled ? "is-scrolled" : ""} ${hidden && !open ? "is-hidden" : ""}`}>
       <a href="#top" className="brand" aria-label={site.name}>
-        <Logo />
+        <Logo size={42} />
         <span>
-          <span className="brand-name">{site.name}</span>
+          <span className="brand-name">Sharmis Vaastu <em>Griha</em></span>
           <span className="brand-tag">{site.tagline}</span>
         </span>
       </a>

@@ -1,24 +1,20 @@
 /**
- * Sharmis Vaastu Griha mark — a home (griha) whose roof is the compass's
- * north point (disha), holding a diya flame, inside a compass ring.
+ * Sharmis Vaastu Griha mark — an arched doorway (griha) holding a lotus,
+ * crowned by a four-point compass star (vaastu / direction).
  */
-export default function Logo({ size = 36, animated = true }) {
+export default function Logo({ size = 40, animated = true, tone = "light" }) {
+  const lotus = tone === "dark" ? "#2c1a0e" : "#faf6ee";
   return (
-    <svg className={`logo ${animated ? "is-animated" : ""}`} viewBox="0 0 48 48" width={size} height={size} aria-hidden>
-      <g className="logo-ring">
-        <circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" strokeWidth="1" opacity=".35" />
-        {[45, 90, 135, 180, 225, 270, 315].map((a) => (
-          <line key={a} x1="24" y1="2.5" x2="24" y2={a % 90 ? "5" : "6"} stroke="currentColor" strokeWidth="1.2"
-            strokeLinecap="round" transform={`rotate(${a} 24 24)`} opacity=".7" />
-        ))}
+    <svg className={`logo ${animated ? "is-animated" : ""}`} viewBox="10 8 44 53" width={Math.round(size * 44 / 53)} height={size} aria-hidden>
+      <path d="M12 60 V30 a20 20 0 0 1 40 0 V60 Z" fill="var(--terracotta, #c4622d)" />
+      <path d="M17 60 V31 a15 15 0 0 1 30 0 V60" fill="none" stroke={lotus} strokeWidth="1" opacity=".35" />
+      <g className="logo-lotus" fill={lotus}>
+        <path d="M32 31 C36.5 37 36.5 45 32 52 C27.5 45 27.5 37 32 31 Z" />
+        <path d="M31 52 C24.5 50.5 20 45.5 19.5 38.5 C25 40.5 29 44.5 31 52 Z" opacity=".85" />
+        <path d="M33 52 C39.5 50.5 44 45.5 44.5 38.5 C39 40.5 35 44.5 33 52 Z" opacity=".85" />
+        <rect x="21" y="53.5" width="22" height="2" rx="1" />
       </g>
-      {/* roof rising into the north point */}
-      <path d="M11 25 L24 4 L37 25" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
-      {/* walls */}
-      <path d="M15 21.5 V37 H33 V21.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
-      {/* diya */}
-      <path className="logo-flame" d="M24 21 C27.2 24.6 27.6 28 24 31 C20.4 28 20.8 24.6 24 21 Z" fill="var(--gold, #c9991a)" />
-      <path d="M19.5 32 Q24 35.5 28.5 32" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+      <path className="logo-star" d="M32 14 L33.8 20.2 L40 22 L33.8 23.8 L32 30 L30.2 23.8 L24 22 L30.2 20.2 Z" fill="var(--gold, #c9991a)" />
     </svg>
   );
 }
