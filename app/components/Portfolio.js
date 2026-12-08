@@ -31,7 +31,7 @@ export default function Portfolio() {
           </button>
         ))}
       </div>
-      <div className="bento" key={cat}>
+      <div className={`bento ${cat === "All" ? "is-all" : ""}`} key={cat} style={{ "--cols": Math.min(list.length, 3) }}>
         {list.map((p, i) => (
           <button key={p.title} className="tile" style={{ "--i": i }} onClick={() => setOpen(p)}>
             <Image src={p.img} alt={p.title} fill sizes="(max-width: 760px) 100vw, 50vw" />

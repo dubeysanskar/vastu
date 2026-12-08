@@ -82,7 +82,7 @@ export const directions = [
 ];
 
 export const projects = [
-  { title: "The Mehta Residence", place: "Mumbai, Maharashtra", tag: "Vastu Compliant", category: "Residential", area: "4,200 sq ft", img: img.living, text: "A full Vastu-led renovation: the entrance moved to the East, the kitchen re-planned into the South-East and a calm, earthy palette throughout." },
+  { title: "The Mehta Residence", place: "Mumbai, Maharashtra", tag: "Vastu Compliant", category: "Residential", area: "4,200 sq ft", img: img.lux, text: "A full Vastu-led renovation: the entrance moved to the East, the kitchen re-planned into the South-East and a calm, earthy palette throughout." },
   { title: "Serenity Villa", place: "Udaipur, Rajasthan", tag: "Complete Redesign", category: "Residential", area: "Villa", img: img.villa, text: "Soft daylight, layered neutrals and a living space oriented to catch the morning sun." },
   { title: "The Arora Suite", place: "Delhi NCR", tag: "Master Suite", category: "Residential", area: "Bedroom", img: img.suite, text: "A South-West master suite grounded with deep earth tones, low lighting and natural textiles." },
   { title: "Workspace Concept", place: "Design study", tag: "Office Lounge", category: "Concepts", area: "Commercial", img: img.office, text: "A concept for a calm, productive office lounge — seating in the South-West for stability, open flow toward the North-East." },
