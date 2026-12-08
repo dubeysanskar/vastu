@@ -14,7 +14,6 @@ import DayPath from "./components/DayPath";
 import Testimonials from "./components/Testimonials";
 import Faq from "./components/Faq";
 import ContactForm from "./components/ContactForm";
-import Logo from "./components/Logo";
 import { site, img, stats, marquee, pillars, services, steps, nav } from "./data";
 
 const Eyebrow = ({ children }) => <p className="eyebrow" data-reveal>{children}</p>;
@@ -94,7 +93,7 @@ export default function Home() {
               <Eyebrow>ABOUT THE STUDIO</Eyebrow>
               <h2 data-reveal>Ancient science. <em className="accent">Modern sanctuaries.</em></h2>
               <p className="body" data-reveal>
-                Since 2008, Sharmis Vaastu Griha has helped families and businesses across Kolkata and West Bengal
+                Since 2008, Sharmi&apos;s Vaastu Griha has helped families and businesses across Kolkata and West Bengal
                 live and work in spaces that are as balanced as they are beautiful. We don&apos;t treat Vastu as a
                 checklist stapled onto a design — it is the design.
               </p>
@@ -288,10 +287,11 @@ export default function Home() {
           <p className="footer-big" data-reveal>Design with intention. <em>Live with ease.</em></p>
           <div className="footer-grid">
             <div className="footer-brand">
-              <Logo size={52} />
+              <Image src="/logo-badge.png" alt={`${site.name} logo`} width={150} height={150} className="footer-badge" />
               <div>
                 <strong>{site.name}</strong>
-                <span>Vastu Shastra + Interior Design · Kolkata</span>
+                <span>Traditional Vaastu · Practical Interiors · Thoughtful Living</span>
+                <em className="footer-motto">&ldquo;{site.motto}&rdquo;</em>
               </div>
             </div>
             <nav>
@@ -303,7 +303,7 @@ export default function Home() {
             </div>
           </div>
           <div className="footer-bottom">
-            <span>© {new Date().getFullYear()} Sharmis Vaastu Griha Design Studio</span>
+            <span>© {new Date().getFullYear()} Sharmi&apos;s Vaastu Griha · {site.motto}</span>
             <a href="#top">Back to top ↑</a>
           </div>
         </div>

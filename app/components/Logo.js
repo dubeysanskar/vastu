@@ -1,20 +1,18 @@
-/**
- * Sharmis Vaastu Griha mark — an arched doorway (griha) holding a lotus,
- * crowned by a four-point compass star (vaastu / direction).
- */
-export default function Logo({ size = 40, animated = true, tone = "light" }) {
-  const lotus = tone === "dark" ? "#2c1a0e" : "#faf6ee";
+/** Sharmi's Vaastu Griha mark — house with an eight-point Vaastu star (from the studio's logo). */
+const STAR = "M550.0 345.0 L557.7 388.5 L581.1 375.9 L568.5 399.3 L612.0 407.0 L568.5 414.7 L581.1 438.1 L557.7 425.5 L550.0 469.0 L542.3 425.5 L518.9 438.1 L531.5 414.7 L488.0 407.0 L531.5 399.3 L518.9 375.9 L542.3 388.5 Z";
+
+export default function Logo({ size = 40, animated = true }) {
   return (
-    <svg className={`logo ${animated ? "is-animated" : ""}`} viewBox="10 8 44 53" width={Math.round(size * 44 / 53)} height={size} aria-hidden>
-      <path d="M12 60 V30 a20 20 0 0 1 40 0 V60 Z" fill="var(--terracotta, #c4622d)" />
-      <path d="M17 60 V31 a15 15 0 0 1 30 0 V60" fill="none" stroke={lotus} strokeWidth="1" opacity=".35" />
-      <g className="logo-lotus" fill={lotus}>
-        <path d="M32 31 C36.5 37 36.5 45 32 52 C27.5 45 27.5 37 32 31 Z" />
-        <path d="M31 52 C24.5 50.5 20 45.5 19.5 38.5 C25 40.5 29 44.5 31 52 Z" opacity=".85" />
-        <path d="M33 52 C39.5 50.5 44 45.5 44.5 38.5 C39 40.5 35 44.5 33 52 Z" opacity=".85" />
-        <rect x="21" y="53.5" width="22" height="2" rx="1" />
+    <svg className={`logo ${animated ? "is-animated" : ""}`} viewBox="362 176 376 340" width={Math.round((size * 376) / 340)} height={size} aria-hidden>
+      <g fill="none" stroke="#bb8a3e" strokeWidth="18" strokeLinecap="square" strokeLinejoin="miter">
+        <path d="M384 330 L550 194 L716 330" />
+        <path d="M416 324 V498 H684 V324" strokeLinejoin="round" />
       </g>
-      <path className="logo-star" d="M32 14 L33.8 20.2 L40 22 L33.8 23.8 L32 30 L30.2 23.8 L24 22 L30.2 20.2 Z" fill="var(--gold, #c9991a)" />
+      <rect x="628" y="226" width="29" height="64" fill="#bb8a3e" />
+      <g className="logo-star">
+        <path d={STAR} fill="#9a5f12" />
+        <circle cx="550" cy="407" r="12" fill="#faf6ee" />
+      </g>
     </svg>
   );
 }

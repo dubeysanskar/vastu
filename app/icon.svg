@@ -1,8 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#2c1a0e"/>
-  <path d="M13 60 V31 a19 19 0 0 1 38 0 V60 Z" fill="#c4622d"/>
-  <path d="M32 31 C37 37.5 37 45.5 32 53 C27 45.5 27 37.5 32 31 Z" fill="#faf6ee"/>
-  <path d="M30.5 53 C24 51 19.5 46 19.5 39 C25 41 29 45 30.5 53 Z" fill="#faf6ee"/>
-  <path d="M33.5 53 C40 51 44.5 46 44.5 39 C39 41 35 45 33.5 53 Z" fill="#faf6ee"/>
-  <path d="M32 13 L34 20 L41 22 L34 24 L32 31 L30 24 L23 22 L30 20 Z" fill="#f3c34a"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1100">
+  <circle cx="550" cy="550" r="545" fill="#bb8a3e"/>
+  <circle cx="550" cy="550" r="490" fill="#f5e9da"/>
+  <g transform="translate(550 560) scale(1.95) translate(-550 -347)">
+    <g fill="none" stroke="#bb8a3e" stroke-width="26" stroke-linecap="square">
+      <path d="M384 330 L550 194 L716 330"/>
+      <path d="M416 324 V498 H684 V324" stroke-linejoin="round"/>
+    </g>
+    <rect x="628" y="226" width="29" height="64" fill="#bb8a3e"/>
+    <path d="M550.0 345.0 L557.7 388.5 L581.1 375.9 L568.5 399.3 L612.0 407.0 L568.5 414.7 L581.1 438.1 L557.7 425.5 L550.0 469.0 L542.3 425.5 L518.9 438.1 L531.5 414.7 L488.0 407.0 L531.5 399.3 L518.9 375.9 L542.3 388.5 Z" fill="#9a5f12" transform="translate(550 407) scale(1.25) translate(-550 -407)"/>
+    <circle cx="550" cy="407" r="16" fill="#f5e9da"/>
+  </g>
 </svg>

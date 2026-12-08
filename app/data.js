@@ -1,6 +1,7 @@
 export const site = {
-  name: "Sharmis Vaastu Griha",
-  tagline: "DESIGN · HARMONY",
+  name: "Sharmi's Vaastu Griha",
+  tagline: "Traditional Vaastu · Practical Interiors",
+  motto: "Apka Ghar, Humara Protection",
   phone: "+91 9748444922",
   whatsapp: "919748444922",
   email: "sharmisdesigns@gmail.com",

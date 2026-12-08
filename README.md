@@ -1,6 +1,6 @@
-# Sharmis Vaastu Griha — Website
+# Sharmi's Vaastu Griha — Website
 
-Marketing site for **Sharmis Vaastu Griha**, a Vastu consultant & interior design studio in Kolkata.
+Marketing site for **Sharmi's Vaastu Griha**, a Vastu consultant & interior design studio in Kolkata.
 Built with **Next.js 16 (App Router)** and plain JavaScript + CSS — no UI libraries.
 
 ## Run locally

@@ -30,7 +30,7 @@ export default function Header() {
       <a href="#top" className="brand" aria-label={site.name}>
         <Logo size={42} />
         <span>
-          <span className="brand-name">Sharmis Vaastu <em>Griha</em></span>
+          <span className="brand-name">{site.name}</span>
           <span className="brand-tag">{site.tagline}</span>
         </span>
       </a>
